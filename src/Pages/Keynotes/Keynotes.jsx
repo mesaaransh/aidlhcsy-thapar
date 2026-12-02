@@ -21,7 +21,7 @@ export default function Keynotes() {
                         <div className="speakerdtv">
                             <div>31st Feburary 2026</div>
                             <div>12 Noon</div>
-                            {/* <div>Online</div> */}
+                            <div>Offline</div>
                         </div>
                     </div>
 
@@ -41,7 +41,7 @@ export default function Keynotes() {
                         <div className="speakerdtv">
                             <div>31st Feburary 2026</div>
                             <div>12 Noon</div>
-                            {/* <div>Online</div> */}
+                            <div>Offline</div>
                         </div>
                     </div>
 
@@ -61,7 +61,7 @@ export default function Keynotes() {
                         <div className="speakerdtv">
                             <div>31st Feburary 2026</div>
                             <div>12 Noon</div>
-                            {/* <div>Online</div> */}
+                            <div>Offline</div>
                         </div>
                     </div>
 
