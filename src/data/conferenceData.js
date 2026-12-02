@@ -125,7 +125,7 @@ export const keynotes = [
         bio: "Tim Miller is a world-leading researcher in Explainable Artificial Intelligence (XAI), focusing on developing methods to make AI systems transparent and interpretable. His work uniquely integrates insights from cognitive science and human-computer interaction to build human-centered AI. He is highly cited for foundational research that helps people understand, trust, and collaborate with complex AI decision-making systems.",
         sessionDate: "18th January 2027",
         sessionTime: "4:30 - 6:00 PM",
-        // sessionMode: "Online"
+        sessionMode: "Offline"
     },
     {
         id: 2,
@@ -136,8 +136,7 @@ export const keynotes = [
         bio: "Prof. Nico F. Declercq is a distinguished physicist and mechanical engineer renowned for his contributions to ultrasonics, diffraction theory, acousto-optics, and medical physics. His research combines theoretical and experimental approaches to linear and nonlinear ultrasonics, with applications in conventional materials, composites, solar energy systems, and metamaterials. In recent years, he has been developing Trembling Spacetime Relativity Theory (TSRT), a novel geometric framework that seeks to advance our understanding of the fundamental laws governing nature. His work has significantly contributed to both fundamental science and engineering applications across multiple disciplines.",
         sessionDate: "20th January 2027",
         sessionTime: "2:30 - 4:00 PM",
-        // sessionMode: "Online"
-        
+        sessionMode: "Offline"
     },
     {   
         id: 3,
@@ -148,7 +147,7 @@ export const keynotes = [
         bio: "Jiří Hošek is a prolific researcher in wireless communications, having co-authored over 130 papers on 4G/5G cellular systems, the Internet of Things (IoT), and network performance. His work centrally focuses on optimizing Quality of Service (QoS) and Quality of Experience (QoE) for network users. His recent research also leverages AI and machine learning for optimizing emerging technologies, including UAV (drone) communication, mmWave networks, and satellite systems.",
         sessionDate: "19th January 2027",
         sessionTime: "9:30 - 11:00 AM",
-        // sessionMode: "Online"
+        sessionMode: "Offline"
     }
 ];
 
