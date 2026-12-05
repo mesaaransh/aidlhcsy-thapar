@@ -37,13 +37,13 @@ export const importantDates = [
     {
         id: 5,
         label: "Camera Ready Submission",
-        date: "8th December 2026",
+        date: "15th December 2026",
         key: "cameraReady"
     },
     {
         id: 6,
         label: "Registration Deadline (Early Bird)",
-        date: "20th December 2026",
+        date: "25th December 2026",
         key: "registration"
     },
     {

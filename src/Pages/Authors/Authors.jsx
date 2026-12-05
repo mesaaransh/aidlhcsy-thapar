@@ -102,8 +102,8 @@ export default function Authors() {
                                 { label: "Peer Review Period Start", value: "1st September 2026" },
                                 { label: "Peer Review Period End", value: "1st November 2026" },
                                 { label: "Notification of Acceptance", value: "25th November 2026" },
-                                { label: "Camera Ready Submission", value: "8th December 2026" },
-                                { label: "Registration Deadline (Early Bird)", value: "20th December 2026" },
+                                { label: "Camera Ready Submission", value: "15th December 2026" },
+                                { label: "Registration Deadline (Early Bird)", value: "25th December 2026" },
                                 { label: "Conference Dates", value: "18th – 20th January 2027" },
                             ].map((d) => (
                                 <div className={`date-card${d.highlight ? ' highlight' : ''}`} key={d.label}>
