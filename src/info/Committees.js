@@ -52,7 +52,7 @@ const committeeData = {
                 { name: 'Dr Ashutosh Kumar Singh', img: './dummy.jpg', position: 'Thapar Institute of Engineering and Technology, Patiala, India' },
                 { name: 'Prof Fernando Díaz de María', img: './dummy.jpg', position: 'Departamento de Teoría de la Señal y Comunicaciones, Universidad Carlos III de Madrid, Spain' },
                 { name: 'Dr Tarunpreet Bhatia', img: './dummy.jpg', position: 'Thapar Institute of Engineering and Technology, Patiala, India' },
-
+                { name: 'Dr. Subham Badhyal', img: './dummy.jpg', position: 'Bubba Watson & PING Golf Motion Analysis Laboratory; Department of Child Health University of Arizona - Phoenix' },
             ],
         },
         {
