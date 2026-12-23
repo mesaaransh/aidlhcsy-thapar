@@ -1,10 +1,10 @@
 import "./Registration.css";
 import PageHero from "../../Components/Common/PageHero";
 import SponsorsBar from "../../Components/Common/SponsorsBar";
+import AccountDetails from "./AccountDetails";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import {
     faExclamationTriangle,
-    faUniversity,
     faClipboardList,
 } from "@fortawesome/free-solid-svg-icons";
 
@@ -99,23 +99,14 @@ export default function Registration() {
                             </tbody>
                         </table>
                     </div>
+
+                    <p style={{ marginTop: 20, marginBottom: 0 }}>
+                        There is no early-bird discount. These fees apply throughout the registration period.
+                    </p>
                 </div>
 
                 {/* ═══ Account Details ═══ */}
-                <div className="reg-section">
-                    <h2 className="reg-section-title">
-                        <FontAwesomeIcon icon={faUniversity} />
-                        Account Details
-                    </h2>
-
-                    <div className="coming-soon-box">
-                        <div className="coming-soon-icon">🔜</div>
-                        <div>
-                            <h3>To be updated soon</h3>
-                            <p>Bank account details for registration payment will be shared here shortly. Please check back later.</p>
-                        </div>
-                    </div>
-                </div>
+                <AccountDetails />
 
                 {/* ═══ Registration Procedure ═══ */}
                 <div className="reg-section">
@@ -126,32 +117,42 @@ export default function Registration() {
 
                     <div className="procedure-content">
                         <p>
-                            All participants are requested to register online. The participants should submit the filled registration form along with an electronic receipt. Please mention <strong>AIDL-HCSY 2027</strong> in the transaction remarks.
+                            Authors are requested to complete registration by <strong>28 December 2026</strong>.
                         </p>
 
                         <div className="procedure-steps">
                             <div className="procedure-step">
                                 <span className="procedure-num">1</span>
-                                <p>Complete the payment as per the applicable registration fee mentioned above.</p>
+                                <p>Pay the applicable fee by bank transfer or UPI QR code. Mention <strong>AIDL-HCSY 2027</strong> and your <strong>Paper ID</strong> in the remarks, wherever possible.</p>
                             </div>
                             <div className="procedure-step">
                                 <span className="procedure-num">2</span>
-                                <p>Fill the online registration form (link will be shared soon).</p>
+                                <p>
+                                    Fill in the{" "}
+                                    <a href="https://forms.gle/a8vuJTufvQkAdnc98" target="_blank" rel="noopener noreferrer">
+                                        online registration form
+                                    </a>{" "}
+                                    and upload your proof of payment.
+                                </p>
                             </div>
                             <div className="procedure-step">
                                 <span className="procedure-num">3</span>
-                                <p>Upload the payment receipt along with the registration form.</p>
+                                <p>For the IEEE member fee, you must hold a valid IEEE membership and upload proof of it in the same form.</p>
                             </div>
                             <div className="procedure-step">
                                 <span className="procedure-num">4</span>
-                                <p>A confirmation email will be sent to your registered email address upon successful registration.</p>
+                                <p>Registration is complete only after your payment and submitted form are verified.</p>
                             </div>
                         </div>
 
                         <div className="procedure-note">
                             <FontAwesomeIcon icon={faExclamationTriangle} />
-                            <p>At least <strong>one author</strong> per accepted paper must register with a <strong>full registration</strong> and present the paper at the conference. Papers not presented will not be included in the final proceedings or submitted to IEEE Xplore.</p>
+                            <p>At least <strong>one author</strong> per accepted paper must register with a <strong>full registration</strong> and present the paper at the conference. Inclusion in the final proceedings and submission for consideration in IEEE Xplore® are subject to registration, presentation and IEEE publication requirements.</p>
                         </div>
+
+                        <p style={{ marginTop: 20, marginBottom: 0 }}>
+                            For any assistance, contact <a href="mailto:aidlhcsy-ieee@thapar.edu">aidlhcsy-ieee@thapar.edu</a>.
+                        </p>
                     </div>
                 </div>
             </div>
