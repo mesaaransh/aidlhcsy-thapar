@@ -176,7 +176,6 @@ export default function Authors() {
                                 <h4>Page Limit</h4>
                                 <ul>
                                     <li>Maximum: <strong>6 pages</strong></li>
-                                    <li>One additional page allowed with payment of extra page charges during registration.</li>
                                 </ul>
                             </div>
                             <div className="manuscript-card">
