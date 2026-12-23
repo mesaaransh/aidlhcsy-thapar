@@ -8,6 +8,8 @@ import {
     faClipboardList,
 } from "@fortawesome/free-solid-svg-icons";
 
+const REGISTRATION_FORM = "https://forms.gle/a8vuJTufvQkAdnc98";
+
 const registrationFees = [
     {
         category: "Regular Author Academician",
@@ -49,7 +51,7 @@ export default function Registration() {
 
             <div className="page">
                 {/* ═══ Submit Paper Button ═══ */}
-                <div className="submit-paper-wrapper">
+                <div className="submit-paper-wrapper" style={{ flexWrap: "wrap", gap: 16 }}>
                     <a
                         href="https://cmt3.research.microsoft.com/User/Login?ReturnUrl=%2FAIDLHCSY2027%2FSubmission%2FManage"
                         target="_blank"
@@ -59,6 +61,15 @@ export default function Registration() {
                         <FontAwesomeIcon icon={faClipboardList} />
                         Submit Paper
                     </a>
+                    {/* <a
+                        href={REGISTRATION_FORM}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="submit-paper-btn"
+                    >
+                        <FontAwesomeIcon icon={faClipboardList} />
+                        Fill registration form
+                    </a> */}
                 </div>
 
                 {/* ═══ Registration Fee ═══ */}
@@ -108,6 +119,26 @@ export default function Registration() {
                 {/* ═══ Account Details ═══ */}
                 <AccountDetails />
 
+                {/* ═══ Registration Form ═══ */}
+                <div className="reg-section" style={{ textAlign: "center", border: "2px solid var(--primary)" }}>
+                    <h2 className="reg-section-title" style={{ justifyContent: "center" }}>
+                        <FontAwesomeIcon icon={faClipboardList} />
+                        Registration Form
+                    </h2>
+                    <p style={{ marginBottom: 24 }}>
+                        Paid the fee? Fill in the form and upload your proof of payment by <strong>28 December 2026</strong>.
+                    </p>
+                    <a
+                        href={REGISTRATION_FORM}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="submit-paper-btn"
+                    >
+                        <FontAwesomeIcon icon={faClipboardList} />
+                        Fill registration form
+                    </a>
+                </div>
+
                 {/* ═══ Registration Procedure ═══ */}
                 <div className="reg-section">
                     <h2 className="reg-section-title">
@@ -129,7 +160,7 @@ export default function Registration() {
                                 <span className="procedure-num">2</span>
                                 <p>
                                     Fill in the{" "}
-                                    <a href="https://forms.gle/a8vuJTufvQkAdnc98" target="_blank" rel="noopener noreferrer">
+                                    <a href={REGISTRATION_FORM} target="_blank" rel="noopener noreferrer">
                                         online registration form
                                     </a>{" "}
                                     and upload your proof of payment.
