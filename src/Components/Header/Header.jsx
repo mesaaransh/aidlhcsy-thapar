@@ -76,7 +76,21 @@ export default function Header() {
             </ul>
           </li>
 
-          <li className="dropdown">
+          {/* <li className="dropdown">
+            <span>Committee <FontAwesomeIcon icon={faCaretDown} /></span>
+            <ul className="dropdown-menu">
+              <li><Link to="/OrgCommittee">Organizing Committee</Link></li>
+              <li><Link to="/SupCommittee">Supporting Committee</Link></li>
+              <li><Link to="/tpc">Technical Program Committee</Link></li>
+              <li><Link to="/SOCommittee">Section Oversight Committee</Link></li>
+            </ul>
+          </li> */}
+
+          <li><Link to='/authors'>Author's Area</Link></li>
+
+          <li><Link to='/registration'>Registration</Link></li>
+          <li><Link to='/venue'>Venue</Link></li>
+            <li className="dropdown">
             <span>Committee <FontAwesomeIcon icon={faCaretDown} /></span>
             <ul className="dropdown-menu">
               <li><Link to="/OrgCommittee">Organizing Committee</Link></li>
@@ -85,11 +99,6 @@ export default function Header() {
               <li><Link to="/SOCommittee">Section Oversight Committee</Link></li>
             </ul>
           </li>
-
-          <li><Link to='/authors'>Author's Area</Link></li>
-
-          <li><Link to='/registration'>Registration</Link></li>
-          <li><Link to='/venue'>Venue</Link></li>
         </ul>
       </div>
     </nav>
