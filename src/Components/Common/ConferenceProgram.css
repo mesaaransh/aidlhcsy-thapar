@@ -1,0 +1,49 @@
+.program { max-width: 760px; margin: 0 auto; }
+
+.program-days { display: flex; gap: 8px; margin-bottom: 24px; }
+.program-days button {
+    flex: 1; padding: 12px; cursor: pointer; font: inherit; font-weight: 700;
+    background: #fff; color: #0d2b66;
+    border: 2px solid #0d2b66; border-radius: 6px;
+}
+.program-days button[aria-pressed="true"] { background: #0d2b66; color: #fff; }
+.program-days button:focus-visible { outline: 3px solid #c4933f; outline-offset: 2px; }
+
+/* The diamond-and-line timeline echoes the conference poster */
+.program-timeline { list-style: none; margin: 0; padding: 0; }
+.program-timeline > li {
+    --accent: #0d2b66;
+    position: relative; display: grid; grid-template-columns: 96px minmax(0, 1fr);
+    gap: 12px; align-items: center; padding: 10px 0 10px 36px;
+}
+.program-timeline > li::before {
+    content: ""; position: absolute; left: 6px; top: 50%;
+    width: 12px; height: 12px; background: var(--accent);
+    transform: translateY(-50%) rotate(45deg); z-index: 1;
+}
+.program-timeline > li::after {
+    content: ""; position: absolute; left: 11px; top: 0; bottom: 0;
+    width: 2px; background: #c9d6ee;
+}
+.program-timeline > li:first-child::after { top: 50%; }
+.program-timeline > li:last-child::after { bottom: 50%; }
+
+.program-timeline .is-papers { --accent: #0f8fa8; }
+.program-timeline .is-break { --accent: #c4933f; }
+
+.program-timeline time { font-weight: 700; color: var(--accent); font-variant-numeric: tabular-nums; }
+.program-card {
+    padding: 12px 16px; background: #fff; color: #222;
+    border-left: 4px solid var(--accent); border-radius: 0 6px 6px 0;
+}
+.program-timeline .is-break .program-card { background: transparent; }
+
+.program-note { margin: 16px 0; font-size: 0.9rem; color: #555; text-align: center; }
+.program-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+.program-card details { margin-top: 10px; }
+.program-card summary { cursor: pointer; color: #0d2b66; font-weight: 600; }
+.program-card ul { margin: 8px 0 0; padding-left: 18px; }
+.program-card ul li { margin-bottom: 8px; line-height: 1.5; }
+@media (max-width: 520px) {
+    .program-timeline > li { grid-template-columns: minmax(0, 1fr); gap: 4px; }
+}

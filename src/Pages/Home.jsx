@@ -19,6 +19,7 @@ import MemberCard from "../Components/Common/MemberCard";
 import HeaderSlideshow from "../Components/Header/HeaderSlideShow";
 import Floater from "./Floater";
 import { conferenceInfo, conferenceThemes, sponsors, keynotes } from "../data/conferenceData";
+import ConferenceProgram from "../Components/Common/ConferenceProgram";
 
 // Icon mapping for dynamic rendering
 const iconMap = {
@@ -124,10 +125,8 @@ export default function Home() {
                         </div>
                     </Section>
 
-                    <Section title="Important Dates" variant="block">
-                        <div className="important-dates-image-container" style={{ display: 'flex', justifyContent: 'center' }}>
-                            <img src="./Impdates.png" alt="Important Dates" style={{ maxWidth: '400px', width: '100%', height: 'auto', borderRadius: '8px', boxShadow: '0 4px 6px -1px rgba(0, 0, 0, 0.1)' }} />
-                        </div>
+                   <Section title="Conference Program" variant="block">
+                    <ConferenceProgram />
                     </Section>
 
                    
